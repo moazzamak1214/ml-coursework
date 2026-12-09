@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+*.csv
+*.xlsx
+*.zip
+*.joblib
+*.h5
+*.pkl
+*.npy
+*.pdf
